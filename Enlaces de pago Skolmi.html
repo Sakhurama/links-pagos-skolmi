@@ -1,0 +1,171 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Enlaces de pago Skolmi</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a reference sheet advisors keep open while chatting on WhatsApp
+   IDEA the payments page itself, one band per platform in its own colour
+   PICTURE the list of links grouped by platform, each with what the family will see
+   COLOUR white ground, near-black ink, platform colours: purple #591352, navy #00194A, teal #037470
+   TYPE Poppins (the site's own face) for everything
+   LAYOUT title + how-to row on top; three platform bands, rows of pago / qué ve / enlace; phone stacks each row */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1218);--ink:light-dark(#151821,#e8eaf0);--muted:light-dark(#525866,#a4abb8);--line:light-dark(#e3e6ec,#262b36);--soft:light-dark(#f5f7fb,#171b24);--ok:light-dark(#0e7a3f,#5fd38f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Poppins",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{padding-block:clamp(28px,4vw,48px) 8px}
+h1{font-size:clamp(30px,4.4vw,44px);line-height:1.08;letter-spacing:-.02em;margin:0 0 10px;font-weight:700}
+.lead{max-width:62ch;margin:0;color:var(--muted)}
+.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:flex-end;justify-content:space-between}
+.modos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.modo{background:var(--soft);border-radius:14px;padding:14px 16px;display:flex;gap:12px;align-items:flex-start}
+.modo p{margin:0;font-size:14px;color:var(--muted)}
+.modo b{display:block;color:var(--ink);font-size:15px;font-weight:600}
+.tag{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;border-radius:999px;padding:3px 10px;font-size:13px;font-weight:600}
+.tag.abre{background:light-dark(#e6f3f2,#12322f);color:light-dark(#03605c,#7fd6cf)}
+.tag.tarjeta{background:light-dark(#fdf1e0,#3a2a12);color:light-dark(#8a4b00,#f3bd72)}
+.tag svg{width:14px;height:14px}
+.btn{font:inherit;font-size:14px;font-weight:600;border-radius:999px;cursor:pointer;padding:9px 16px;min-height:40px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);white-space:nowrap}
+.btn:hover{background:var(--soft)}
+.btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.btn.ok{border-color:var(--ok);color:var(--ok)}
+section{margin-top:32px}
+.banda{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;color:#fff;border-radius:16px 16px 0 0;padding:14px 18px}
+.banda h2{margin:0;font-size:20px;font-weight:600;line-height:1.2}
+.banda span{font-size:14px;opacity:.9}
+.banda .btn{border-color:rgba(255,255,255,.7);color:#fff;min-height:36px;padding:6px 14px}
+.banda .btn:hover{background:rgba(255,255,255,.14)}
+.banda .btn.ok{border-color:#fff}
+.lista{border:1px solid var(--line);border-top:0;border-radius:0 0 16px 16px;overflow:hidden}
+.fila{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr) minmax(0,1.5fr);gap:12px 20px;align-items:center;padding:16px 18px;border-top:1px solid var(--line)}
+.fila:first-child{border-top:0}
+.pago{font-weight:600;line-height:1.35}
+.que{font-size:14px;color:var(--muted)}
+.que .tag{margin-bottom:6px}
+.url{display:flex;gap:10px;align-items:center;justify-content:space-between;background:var(--soft);border-radius:12px;padding:8px 8px 8px 12px}
+.url code{font:500 13.5px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere;color:var(--ink)}
+.url .btn{min-height:36px;padding:6px 12px;font-size:13px}
+.notas{margin:36px 0 48px;padding:18px 20px;border-radius:16px;background:var(--soft)}
+.notas h2{font-size:17px;margin:0 0 8px;font-weight:600}
+.notas ul{margin:0;padding-left:20px;color:var(--muted);font-size:15px}
+.notas li+li{margin-top:6px}
+.estado{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:999px;font-size:14px;font-weight:500}
+@media(max-width:820px){.fila{grid-template-columns:minmax(0,1fr)}.modos{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="top">
+      <div>
+        <h1>Enlaces de pago Skolmi</h1>
+        <p class="lead">Envía a la familia el enlace del pago que necesita. Al abrirlo, la página de pagos de su plataforma la lleva directo a ese pago.</p>
+      </div>
+      <button class="btn" id="copiar-todo" type="button">Copiar lista completa</button>
+    </div>
+    <div class="modos">
+      <div class="modo">
+        <span class="tag abre"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Abre el pago</span>
+        <p><b>El pago se abre solo.</b>La familia ve de inmediato el primer paso: el documento o los datos del estudiante.</p>
+      </div>
+      <div class="modo">
+        <span class="tag tarjeta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>Lleva a la tarjeta</span>
+        <p><b>La página baja hasta la tarjeta y la resalta.</b>Primero hay que elegir el producto en la tarjeta y luego pulsar Pagar.</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="grupos"></main>
+
+  <aside class="notas">
+    <h2>Para tener en cuenta</h2>
+    <ul>
+      <li>Los enlaces solo abren el primer paso del pago. Nunca llevan datos del estudiante: la familia los escribe al abrirlo.</li>
+      <li>Si la familia cierra el pago o pulsa "atrás", vuelve a la página de pagos de su plataforma; puede reabrirlo desde la tarjeta.</li>
+      <li>Los enlaces de Certificados y Derechos de grado cambian según la plataforma: usa el de la plataforma del estudiante.</li>
+    </ul>
+  </aside>
+</div>
+
+<div class="estado" id="estado" role="status" aria-live="polite" hidden></div>
+
+<script>
+{
+  const DOMINIO = "skolmi.com";
+  const grupos = [
+    { nombre: "Plataforma Jóvenes", color: "#591352", ruta: "/pagos/jovenes", pagos: [
+      { pago: "Anualidad", modo: "abre", que: "Formulario de Anualidad: la familia escribe los datos del estudiante y recibe en su correo el enlace para continuar con la matrícula.", id: "anualidad" },
+      { pago: "Cuota mensual", modo: "abre", que: "Pide el documento del estudiante y luego deja elegir las cuotas pendientes.", id: "cuota-mensual" },
+      { pago: "Mejoramiento y/o nivelación", modo: "abre", que: "Pide el documento del estudiante y muestra el valor según las asignaturas a nivelar.", id: "nivelacion" },
+      { pago: "Certificados, duplicados y otros", modo: "tarjeta", que: "La familia elige el certificado en la tarjeta y pulsa Pagar.", id: "certificados" },
+      { pago: "Derechos de grado (undécimo)", modo: "abre", que: "Pide el documento del estudiante.", id: "derechos-grado" }
+    ]},
+    { nombre: "Plataforma Extraedad", color: "#00194A", ruta: "/pagos/extraedad", pagos: [
+      { pago: "Extraedad · Ciclo 2 al 4", modo: "tarjeta", que: "La familia elige el pago (total, primera cuota o cuota mensual) en la tarjeta y pulsa Pagar.", id: "ciclo-2-al-4" },
+      { pago: "Extraedad · Ciclo 5 al 6", modo: "tarjeta", que: "La familia elige el pago en la tarjeta y pulsa Pagar.", id: "ciclo-5-al-6" },
+      { pago: "Certificados, duplicados y otros", modo: "tarjeta", que: "La familia elige el certificado en la tarjeta y pulsa Pagar.", id: "certificados" },
+      { pago: "Derechos de grado Extraedad", modo: "abre", que: "Pide nombre, apellidos, documento, teléfono y correo del estudiante.", id: "derechos-grado" }
+    ]},
+    { nombre: "Plataforma Adultos", color: "#037470", ruta: "/pagos/adultos", pagos: [
+      { pago: "Pagos · Adultos (mensualidad)", modo: "tarjeta", que: "La familia elige el valor de su mensualidad en la tarjeta y pulsa Pagar.", id: "mensualidad" },
+      { pago: "Certificados, duplicados y otros", modo: "tarjeta", que: "La familia elige el certificado en la tarjeta y pulsa Pagar.", id: "certificados" },
+      { pago: "Derechos de grado Adultos", modo: "abre", que: "Pide nombre, apellidos, documento, teléfono y correo del estudiante.", id: "derechos-grado" }
+    ]}
+  ];
+
+  const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const enlace = (g, p) => `${DOMINIO}${g.ruta}?pago=${p.id}`;
+  const etiqueta = { abre: "Abre el pago", tarjeta: "Lleva a la tarjeta" };
+  const flecha = { abre: '<path d="M5 12h14M13 6l6 6-6 6"/>', tarjeta: '<path d="M12 5v14M6 13l6 6 6-6"/>' };
+
+  document.getElementById("grupos").innerHTML = grupos.map((g, gi) => `
+    <section aria-labelledby="g${gi}">
+      <div class="banda" style="background:${g.color}">
+        <div><h2 id="g${gi}">${esc(g.nombre)}</h2><span>${esc(DOMINIO + g.ruta)}</span></div>
+        <button class="btn" type="button" data-grupo="${gi}">Copiar enlaces de ${esc(g.nombre.replace("Plataforma ", ""))}</button>
+      </div>
+      <div class="lista">
+        ${g.pagos.map((p) => `
+          <div class="fila">
+            <div class="pago">${esc(p.pago)}</div>
+            <div class="que"><span class="tag ${p.modo}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${flecha[p.modo]}</svg>${etiqueta[p.modo]}</span><br>${esc(p.que)}</div>
+            <div class="url"><code>${esc(enlace(g, p))}</code><button class="btn" type="button" data-copiar="${esc(enlace(g, p))}" aria-label="Copiar enlace de ${esc(p.pago)}">Copiar</button></div>
+          </div>`).join("")}
+      </div>
+    </section>`).join("");
+
+  const textoGrupo = (g) => `*${g.nombre}*\n` + g.pagos.map((p) => `• ${p.pago}: ${enlace(g, p)}`).join("\n");
+  const estado = document.getElementById("estado");
+  let temporizador;
+  const avisar = (texto) => {
+    estado.textContent = texto;
+    estado.hidden = false;
+    clearTimeout(temporizador);
+    temporizador = setTimeout(() => { estado.hidden = true; }, 2200);
+  };
+
+  const copiar = async (texto, boton) => {
+    try {
+      await navigator.clipboard.writeText(texto);
+      const original = boton.textContent;
+      boton.textContent = "Copiado";
+      boton.classList.add("ok");
+      setTimeout(() => { boton.textContent = original; boton.classList.remove("ok"); }, 1800);
+      avisar("Copiado. Ya lo puedes pegar en WhatsApp.");
+    } catch (e) {
+      avisar("No se pudo copiar: selecciona el enlace y cópialo a mano.");
+    }
+  };
+
+  document.addEventListener("click", (evento) => {
+    const boton = evento.target.closest("button");
+    if (!boton) return;
+    if (boton.dataset.copiar) copiar(boton.dataset.copiar, boton);
+    else if (boton.dataset.grupo) copiar(textoGrupo(grupos[Number(boton.dataset.grupo)]), boton);
+    else if (boton.id === "copiar-todo") copiar(grupos.map(textoGrupo).join("\n\n"), boton);
+  });
+}
+</script>
+
+</body></html>
